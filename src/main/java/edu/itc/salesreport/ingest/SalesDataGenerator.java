@@ -15,7 +15,7 @@ import java.util.Random;
 public final class SalesDataGenerator {
     static final String HEADER = "branch,date,receipt_no,sku,product_name,"
             + "category,quantity,unit_price,discount,payment_method";
-    static final List<String> BRANCHES = List.of("PNH", "REP", "BTB");
+    public static final List<String> BRANCHES = List.of("PNH", "REP", "BTB");
     // sku, name, category, unit price in cents
     static final String[][] CATALOG = {
         {"SKU-1001", "Jasmine Rice 5kg", "Grocery", "650"},
@@ -100,8 +100,9 @@ public final class SalesDataGenerator {
     public static void main(String[] args) {
         var month = YearMonth.parse(args.length > 0 ? args[0] : "2026-09");
         int rows = args.length > 1 ? Integer.parseInt(args[1]) : 2_000;
+        Path dir = Path.of(args.length > 2 ? args[2] : "data");
         var files = new SalesDataGenerator()
-                .generate(month, rows, 42L, Path.of("data"));
+                .generate(month, rows, 42L, dir);
         System.out.println("wrote " + files.size() + " files, "
                 + (long) files.size() * rows + " rows");
     }

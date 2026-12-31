@@ -1,0 +1,223 @@
+﻿Lab-06 raw results
+== Hardware ==
+CPU: 13th Gen Intel(R) Core(TM) i5-13420H
+Cores: 8, logical CPUs: 12
+RAM: 15.6 GB
+OS: Microsoft Windows 11 Home Single Language
+javac 25.0.2
+Apache Maven 3.10.3 (4234abdc589185140e07bdddc1df8641e20288df)
+Maven home: C:\Users\U-ser\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\maven\latest
+Java version: 25.0.2, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-25.0.2
+Default locale: en_US, platform encoding: UTF-8, time zone: Asia/Bangkok
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+mvn -q verify: OK
+
+== Task 1: pool ==
+OS threads: 43
+Memory (working set): 3,577 MB
+CPU: 79 %
+jcmd -l:
+5620 c:\Users\U-ser\.vscode\extensions\redhat.java-1.59.0-win32-x64\server\plugins\org.eclipse.equinox.launcher_1.8.0.v20260804-1928.jar -configuration c:\Users\U-ser\AppData\Roaming\Code\User\globalStorage\redhat.java\1.59.0\config_win -data c:\Users\U-ser\AppData\Roaming\Code\User\workspaceStorage\427541f63086707eeb98a7ba7e2b1ad2\redhat.java\jdt_ws --pipe=\\.\pipe\lsp-e67a50dc3d486ce16ba61c84c7de1241-sock
+11704 jdk.jcmd/sun.tools.jcmd.JCmd -l
+15164 edu.itc.salesreport.engine.ObserveRun pool 60 data-big
+jcmd thread entries: 41
+  pool-...-thread-...: 12
+  ForkJoinPool workers: 0
+  GC Thread#: 10
+  other G1 threads: 6
+  C1/C2 compiler: 2
+  main: 1
+  other JVM threads: 10
+pid          15164
+parent pid   6892
+logical CPUs 12
+mode         pool
+run  1: 1296 ms, revenue 19410288.52, java threads 19 (peak 19)
+run  2:  768 ms, revenue 19410288.52, java threads 19 (peak 19)
+run  3:  667 ms, revenue 19410288.52, java threads 8 (peak 19)
+run  4:  688 ms, revenue 19410288.52, java threads 19 (peak 19)
+run  5:  668 ms, revenue 19410288.52, java threads 19 (peak 19)
+run  6:  695 ms, revenue 19410288.52, java threads 13 (peak 19)
+run  7:  626 ms, revenue 19410288.52, java threads 19 (peak 19)
+run  8:  609 ms, revenue 19410288.52, java threads 19 (peak 19)
+run  9:  558 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 10:  632 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 11:  657 ms, revenue 19410288.52, java threads 10 (peak 19)
+run 12:  594 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 13:  579 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 14:  530 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 15:  663 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 16:  645 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 17:  601 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 18:  556 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 19:  593 ms, revenue 19410288.52, java threads 7 (peak 19)
+run 20:  652 ms, revenue 19410288.52, java threads 14 (peak 19)
+run 21:  572 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 22:  581 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 23:  525 ms, revenue 19410288.52, java threads 11 (peak 19)
+run 24:  627 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 25:  627 ms, revenue 19410288.52, java threads 8 (peak 19)
+run 26:  591 ms, revenue 19410288.52, java threads 10 (peak 19)
+run 27:  539 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 28:  616 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 29:  586 ms, revenue 19410288.52, java threads 13 (peak 19)
+run 30:  662 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 31:  557 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 32:  522 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 33:  585 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 34:  637 ms, revenue 19410288.52, java threads 8 (peak 19)
+run 35:  585 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 36:  631 ms, revenue 19410288.52, java threads 13 (peak 19)
+run 37:  716 ms, revenue 19410288.52, java threads 12 (peak 19)
+run 38:  576 ms, revenue 19410288.52, java threads 17 (peak 19)
+run 39:  547 ms, revenue 19410288.52, java threads 16 (peak 19)
+run 40:  476 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 41:  495 ms, revenue 19410288.52, java threads 7 (peak 19)
+run 42:  501 ms, revenue 19410288.52, java threads 12 (peak 19)
+run 43:  475 ms, revenue 19410288.52, java threads 17 (peak 19)
+run 44:  450 ms, revenue 19410288.52, java threads 14 (peak 19)
+run 45:  572 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 46:  474 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 47:  482 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 48:  471 ms, revenue 19410288.52, java threads 14 (peak 19)
+run 49:  472 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 50:  477 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 51:  474 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 52:  440 ms, revenue 19410288.52, java threads 18 (peak 19)
+run 53:  486 ms, revenue 19410288.52, java threads 13 (peak 19)
+run 54:  495 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 55:  493 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 56:  486 ms, revenue 19410288.52, java threads 18 (peak 19)
+run 57:  515 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 58:  489 ms, revenue 19410288.52, java threads 9 (peak 19)
+run 59:  498 ms, revenue 19410288.52, java threads 9 (peak 19)
+run 60:  496 ms, revenue 19410288.52, java threads 16 (peak 19)
+run 61:  493 ms, revenue 19410288.52, java threads 7 (peak 19)
+run 62:  481 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 63:  445 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 64:  551 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 65:  475 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 66:  508 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 67:  466 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 68:  506 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 69:  495 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 70:  491 ms, revenue 19410288.52, java threads 11 (peak 19)
+run 71:  486 ms, revenue 19410288.52, java threads 18 (peak 19)
+run 72:  480 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 73:  502 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 74:  481 ms, revenue 19410288.52, java threads 12 (peak 19)
+run 75:  448 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 76:  504 ms, revenue 19410288.52, java threads 16 (peak 19)
+run 77:  482 ms, revenue 19410288.52, java threads 17 (peak 19)
+run 78:  448 ms, revenue 19410288.52, java threads 15 (peak 19)
+run 79:  537 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 80:  492 ms, revenue 19410288.52, java threads 7 (peak 19)
+run 81:  500 ms, revenue 19410288.52, java threads 15 (peak 19)
+run 82:  476 ms, revenue 19410288.52, java threads 12 (peak 19)
+run 83:  465 ms, revenue 19410288.52, java threads 12 (peak 19)
+run 84:  518 ms, revenue 19410288.52, java threads 9 (peak 19)
+run 85:  476 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 86:  491 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 87:  516 ms, revenue 19410288.52, java threads 9 (peak 19)
+run 88:  497 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 89:  455 ms, revenue 19410288.52, java threads 12 (peak 19)
+run 90:  552 ms, revenue 19410288.52, java threads 9 (peak 19)
+run 91:  558 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 92:  466 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 93:  487 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 94:  472 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 95:  480 ms, revenue 19410288.52, java threads 16 (peak 19)
+run 96:  476 ms, revenue 19410288.52, java threads 17 (peak 19)
+run 97:  469 ms, revenue 19410288.52, java threads 13 (peak 19)
+run 98:  436 ms, revenue 19410288.52, java threads 7 (peak 19)
+run 99:  498 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 100:  507 ms, revenue 19410288.52, java threads 16 (peak 19)
+run 101:  528 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 102:  435 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 103:  518 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 104:  489 ms, revenue 19410288.52, java threads 8 (peak 19)
+run 105:  478 ms, revenue 19410288.52, java threads 18 (peak 19)
+run 106:  482 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 107:  490 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 108:  532 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 109:  579 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 110:  505 ms, revenue 19410288.52, java threads 19 (peak 19)
+run 111:  486 ms, revenue 19410288.52, java threads 19 (peak 19)
+CPU time used by this process: 573031 ms
+
+== Task 1: virtual ==
+OS threads: 46
+Memory (working set): 2,113 MB
+CPU: 80 %
+jcmd -l:
+24036 edu.itc.salesreport.engine.ObserveRun virtual 20 data-big
+5620 c:\Users\U-ser\.vscode\extensions\redhat.java-1.59.0-win32-x64\server\plugins\org.eclipse.equinox.launcher_1.8.0.v20260804-1928.jar -configuration c:\Users\U-ser\AppData\Roaming\Code\User\globalStorage\redhat.java\1.59.0\config_win -data c:\Users\U-ser\AppData\Roaming\Code\User\workspaceStorage\427541f63086707eeb98a7ba7e2b1ad2\redhat.java\jdt_ws --pipe=\\.\pipe\lsp-e67a50dc3d486ce16ba61c84c7de1241-sock
+6296 jdk.jcmd/sun.tools.jcmd.JCmd -l
+jcmd thread entries: 42
+  pool-...-thread-...: 0
+  ForkJoinPool workers: 12
+  GC Thread#: 10
+  other G1 threads: 6
+  C1/C2 compiler: 2
+  main: 1
+  other JVM threads: 11
+pid          24036
+parent pid   6892
+logical CPUs 12
+mode         virtual
+run  1:  911 ms, revenue 19410288.52, java threads 20 (peak 20)
+run  2:  581 ms, revenue 19410288.52, java threads 20 (peak 20)
+run  3:  477 ms, revenue 19410288.52, java threads 20 (peak 20)
+run  4:  488 ms, revenue 19410288.52, java threads 20 (peak 20)
+run  5:  502 ms, revenue 19410288.52, java threads 20 (peak 20)
+run  6:  471 ms, revenue 19410288.52, java threads 20 (peak 20)
+run  7:  504 ms, revenue 19410288.52, java threads 20 (peak 20)
+run  8:  490 ms, revenue 19410288.52, java threads 20 (peak 20)
+run  9:  453 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 10:  496 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 11:  498 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 12:  488 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 13:  447 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 14:  542 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 15:  509 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 16:  505 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 17:  578 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 18:  494 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 19:  515 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 20:  508 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 21:  538 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 22:  493 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 23:  501 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 24:  466 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 25:  507 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 26:  486 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 27:  499 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 28:  456 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 29:  502 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 30:  473 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 31:  471 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 32:  439 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 33:  575 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 34:  473 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 35:  513 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 36:  479 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 37:  478 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 38:  480 ms, revenue 19410288.52, java threads 20 (peak 20)
+run 39:  475 ms, revenue 19410288.52, java threads 20 (peak 20)
+CPU time used by this process: 191875 ms
+
+== Task 2: set 1 ==
+pool-4    pages=900 median= 4878 ms    185 pages/s  latency p50=2457 p95=4643 ms  cpu= 1.9 %
+pool-16   pages=900 median= 1255 ms    717 pages/s  latency p50= 633 p95=1191 ms  cpu= 8.6 %
+pool-64   pages=900 median=  335 ms   2687 pages/s  latency p50= 168 p95= 315 ms  cpu=21.0 %
+pool-256  pages=900 median=  118 ms   7627 pages/s  latency p50=  67 p95= 138 ms  cpu=68.3 %
+virtual   pages=900 median=  106 ms   8491 pages/s  latency p50=  71 p95= 144 ms  cpu=73.1 %
+
+== Task 2: set 2 ==
+pool-4    pages=900 median= 4961 ms    181 pages/s  latency p50=2484 p95=4705 ms  cpu= 2.2 %
+pool-16   pages=900 median= 1253 ms    718 pages/s  latency p50= 628 p95=1184 ms  cpu= 6.3 %
+pool-64   pages=900 median=  329 ms   2736 pages/s  latency p50= 168 p95= 307 ms  cpu=25.8 %
+pool-256  pages=900 median=  119 ms   7563 pages/s  latency p50=  60 p95= 152 ms  cpu=73.0 %
+virtual   pages=900 median=  109 ms   8257 pages/s  latency p50=  70 p95= 104 ms  cpu=68.5 %
+
+DONE
